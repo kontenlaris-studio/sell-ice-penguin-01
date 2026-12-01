@@ -1,3 +1,15 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="sell-ice-penguin-01 logo">
+
+  <p><em>One line that sells ice to a penguin.</em></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Language-Python?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="Language: Python">
+    <img src="https://img.shields.io/badge/License-MIT?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="License: MIT">
+    <img src="https://img.shields.io/badge/By-Kontenlaris%20Studio?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="By Kontenlaris Studio">
+  </p>
+</div>
+
 # sell-ice-penguin-01
 
 [![make.fun · u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
